@@ -6,7 +6,8 @@
    Met deze desktops ben ik vervolgens aan de gang gegaan.<br>
    <br>
   Afgezien van mijn eigen systemen, ben ik bezig geweest met ;<br>
-   Een **compaq SR** 5622 NL<br>
+   Een **compaq SR** 5622 NL<br>1
+
     
 
 
