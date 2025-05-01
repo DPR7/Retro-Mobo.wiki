@@ -7,7 +7,7 @@ Welcome to the Retro-Mobo wiki!
    Met de desktops ben ik vervolgens aan de gang gegaan.<br>
    <br>
   Afgezien van mijn eigen systemen, ben ik bezig geweest met ;<br>
-   Een **compaq SR** 5622 <br>
+   Een **compaq SR** 5622 NL<br>
     
 
 
