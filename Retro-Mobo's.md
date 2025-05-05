@@ -10,7 +10,7 @@
    Met een google actie kwam ik er achter dat Compaq destijds samen werkte met HP.<br>
    Zo ontdekte ik ook instructies van HP voor boards met de M2N68 aanduiding.<br>
    Tweakers komt deze aanduiding : [AX2 4050e, 2GB, GF 6150 SE](https://tweakers.net/pricewatch/227799/hp-compaq-presario-sr5612nl-desktop-pc/specificaties/)<br>
-   Da's aanduiding voor de processor ( AMD Athlon X2 4050 ), het geheugen en de video chip. ( Geforce 6150 / nForce 430 )<br>
+   Da's aanduiding voor de processor ( AMD Athlon X2 4050 ), <br>het geheugen en de video chip. ( Geforce 6150 / nForce 430 )<br>
 
 
     
