@@ -23,6 +23,12 @@ _64<br> Athlon™ 64 X2 , Sempron™ Rev F en Rev G 89W processor._<br>
 
 * _The motherboard comes with four Double Data Rate 2 ( Dual Inline Memory ) sockets._<br>
 
+Met deze toelichting ;<br>
+  _A DDR2 module has the same physical dimensions as a DDR DIMM but has a_
+_240-pin footprint compared to the 184-pin DDR DIMM. DDR2 DIMMs are notched_
+_differently to prevent installation on a DDR DIMM socket._
+<br>
+
 
 
    
