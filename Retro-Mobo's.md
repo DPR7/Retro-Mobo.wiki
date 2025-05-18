@@ -28,6 +28,10 @@ _64<br> Athlon™ 64 X2 , Sempron™ Rev F en Rev G 89W processor._<br>
   > 240-pin footprint compared to the 184-pin DDR DIMM. DDR2 DIMMs are notched<br>
   > differently to prevent installation on a DDR DIMM socket.<br>
   > <br>
+* En deze waarschuwing ;<br>
+  > Unplug the power supply before adding or removing DIMMs or other<br>
+> system components. Failure to do so can cause severe damage to both the<br>
+> motherboard and the components.<br>
 
 
 
