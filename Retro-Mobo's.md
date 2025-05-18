@@ -33,6 +33,9 @@ _64<br> Athlon™ 64 X2 , Sempron™ Rev F en Rev G 89W processor._<br>
   > system components. Failure to do so can cause severe damage to both the<br>
   > motherboard and the components.<br>
 
+Als derde word er iets verteld over de expansions slots<br>
+  > This motherboard supports PCI Express x16 graphic cards that comply
+  > with the PCI Express specifications.> 
 
 
    
