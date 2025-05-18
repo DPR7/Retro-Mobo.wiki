@@ -38,6 +38,7 @@ Als derde word er iets verteld over de expansions slots ;<br>
    En ;
 * _This motherboard supports PCI Express x1 network cards,_
    _SCSI cards and other cards that comply with the PCI Express specifications._<br>
+* _The PCI slots support cards such as a LAN card, SCSI card, USB card.._
 
    
 
