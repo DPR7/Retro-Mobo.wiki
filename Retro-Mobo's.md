@@ -36,7 +36,7 @@ _64<br> Athlon™ 64 X2 , Sempron™ Rev F en Rev G 89W processor._<br>
 Als derde word er iets verteld over de expansions slots ;<br>
 * _This motherboard supports PCI Express x16 graphic cards that comply with the PCI Express specifications._<br>
    En ;
-* _This motherboard supports PCI Express x1 network cards,
+* This motherboard supports PCI Express x1 network cards,
    SCSI cards and other cards that comply with the PCI Express specifications.<br>
 
    
