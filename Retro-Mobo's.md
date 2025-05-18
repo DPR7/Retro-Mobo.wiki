@@ -13,6 +13,10 @@
    Da's referentie voor de processor ( AMD Athlon X2 4050 ), het geheugen en <br>de video chip. ( Geforce 6150 / nForce 430 )<br>
    Via een andere link kwam ik er achter dat het hier wel gaat om board van Asus <br>
    met de naam Narra3 en versie GL8E. En zodoende ook goede manuals.. <br>
+<br><br>
+## Aansluitingen ##
+
+   
 
 
     
