@@ -21,16 +21,8 @@ _64<br> Athlon™ 64 X2 , Sempron™ Rev F en Rev G 89W processor._<br>
 
    Een tweede stap gaat over het plaatsen van RAM geheugen ;<br>
 
-* _The motherboard comes with four Double Data Rate 2 (DDR2) Dual Inline Memory_
-_Modules (DIMM) sockets._<br>
+* _The motherboard comes with four Double Data Rate 2 ( Dual Inline Memory ) sockets._<br>
 
-
-
-
-   
-
-
-    
 
 
    
