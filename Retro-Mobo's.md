@@ -58,6 +58,8 @@ Als derde word er iets verteld over de expansions slots ;<br>
 
 En het resetten van het password van de bios ;
 
+![](http://test.aquapoeder.nl/retro15.jpg)
+
 
 
 
