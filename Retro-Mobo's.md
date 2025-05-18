@@ -47,6 +47,15 @@ Als derde word er iets verteld over de expansions slots ;<br>
    _SCSI cards and other cards that comply with the PCI Express specifications._<br>
 * _The PCI slots support cards such as a LAN card, SCSI card, USB card.._
 
+
+***
+
+### Verder
+
+ gaat het om de verschillende jumpers zoals die van de Real time clock ;
+
+
+
    
 
 
