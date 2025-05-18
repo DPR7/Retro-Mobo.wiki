@@ -17,7 +17,7 @@
 
    In de meeste installatie gidsen, komt na de opsomming vaak een stukje over de processor ;
   * The motherboard comes with a 940-pin AM2 socket designed for the AMD Athlon™
-64/ Athlon™ 64 X2/Sempron™ Rev F/Rev G 89W processor.*<br>
+64<br> Athlon™ 64 X2 , Sempron™ Rev F en Rev G 89W processor.*<br>
 
 
 
