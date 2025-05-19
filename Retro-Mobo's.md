@@ -54,7 +54,7 @@ Als derde word er iets verteld over de expansions slots ;<br>
 
  gaat het om de verschillende jumpers zoals die van de Real time clock ;
 
-![m2n68 5](http://test.aquapoeder.nl/retro15.jpg)
+![m2n68 5](http://test.aquapoeder.nl/retro14.jpg)
 
 En het resetten van het password van de bios ;
 
