@@ -69,10 +69,15 @@ de wat grotere aansluiting worden besproken ;<br><br>
 
 ![m2n68 5](http://test.aquapoeder.nl/retro16.jpg)
 
-**IDE connector (40-1 pin PRIMARY_IDE)**
-> The onboard IDE connector is for the Ultra DMA 133/100/66 signal cable.
+* IDE connector (40-1 pin PRIMARY_IDE)*
 
-* _This motherboard supports PCI Express x1 network cards,_
+Met deze opmerking ;
+> _Pin 20 on the IDE connector is removed to match the covered hole on the_
+_Ultra DMA cable connector. This prevents incorrect insertion when you_
+_connect the IDE cable._
+_• Use the 80-conductor IDE cable for Ultra DMA 100/66 IDE devices._
+
+
 
 
 
