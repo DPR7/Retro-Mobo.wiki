@@ -60,6 +60,14 @@ En het resetten van het password van de bios ;
 
 ![](http://test.aquapoeder.nl/retro15.jpg)
 
+***
+
+### Ook
+
+de wat grotere aansluiting worden besproken <br>
+
+![m2n68 5](http://test.aquapoeder.nl/retro16.jpg)
+
 
 
 
