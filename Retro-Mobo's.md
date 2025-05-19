@@ -90,10 +90,10 @@ komen de connectoren van de voeding of PSU;<br><br>
 
 Met deze opmerkingen ;
 > Do not forget to connect the 4-pin ATX +12 V power plug; otherwise, the
-system will not boot up.
+system will not boot up.<br>
 > Make sure that your ATX 12V power supply can provide 8A on the +12V<br>
-lead and at least 1A on the +5-volt standby lead (+5VSB). The minimum<br>
-recommended wattage is 230 W, or 300W for a fully configured system.<br>
+lead and at least 1A on the +5-volt standby lead (+5VSB). <br>
+> The minimum recommended wattage is 230 W, or 300W for a fully configured system.<br>
 The system can become unstable and might experience difficulty powering<br>
 up if the power supply is inadequate.
 > Use of a PSU with a higher power output is recommended when<br>
