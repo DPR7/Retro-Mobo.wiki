@@ -65,8 +65,13 @@ En het resetten van het password van de bios ;
 ### Ook
 
 de wat grotere aansluiting worden besproken <br>
+**Floppy disk drive connector (34-1 pin FLOPPY)**
 
 ![m2n68 5](http://test.aquapoeder.nl/retro16.jpg)
+
+**IDE connector (40-1 pin PRIMARY_IDE)**
+
+* _This motherboard supports PCI Express x1 network cards,_
 
 
 
