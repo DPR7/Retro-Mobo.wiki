@@ -72,10 +72,10 @@ de wat grotere aansluiting worden besproken ;<br><br>
 * IDE connector (40-1 pin PRIMARY_IDE)*
 
 Met deze opmerking ;
-> _Pin 20 on the IDE connector is removed to match the covered hole on the_
-_Ultra DMA cable connector. This prevents incorrect insertion when you_
-_connect the IDE cable._
-_• Use the 80-conductor IDE cable for Ultra DMA 100/66 IDE devices._
+> Pin 20 on the IDE connector is removed to match the covered hole on the
+ Ultra DMA cable connector. This prevents incorrect insertion when you
+ connect the IDE cable.
+> Use the 80-conductor IDE cable for Ultra DMA 100/66 IDE devices.
 
 
 
