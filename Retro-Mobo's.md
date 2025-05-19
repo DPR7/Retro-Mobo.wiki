@@ -95,7 +95,6 @@ system will not boot up.<br>
 > The minimum recommended wattage is 230 W, or 300W for a fully configured system.<br>
 The system can become unstable and might experience difficulty powering up if the power supply is inadequate.<br>
 > Use of a PSU with a higher power output is recommended when configuring a system with more power-consuming devices. <br>
-The system may become unstable or may not boot up if the power is inadequate.<br>
 
 
 
