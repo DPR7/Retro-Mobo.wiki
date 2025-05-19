@@ -71,6 +71,8 @@ de wat grotere aansluiting worden besproken ;<br><br>
 
 **IDE connector (40-1 pin PRIMARY_IDE)**
 
+![m2n68 6](http://test.aquapoeder.nl/retro17.jpg)
+
 Met deze opmerking ;
 > Pin 20 on the IDE connector is removed to match the covered hole on the
  Ultra DMA cable connector. This prevents incorrect insertion when you
