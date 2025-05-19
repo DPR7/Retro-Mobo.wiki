@@ -79,6 +79,29 @@ Met deze opmerking ;
  connect the IDE cable.
 > Use the 80-conductor IDE cable for Ultra DMA 100/66 IDE devices.
 
+***
+
+### Daarna
+
+komen de connectoren van de voeding of PSU;<br>
+**ATX power connectors (24-pin ATXPOWER, 4-pin ATX_CPU)**
+
+![m2n68 6](http://test.aquapoeder.nl/retro18.jpg)
+
+Met deze opmerkingen ;
+> Do not forget to connect the 4-pin ATX +12 V power plug; otherwise, the
+system will not boot up.
+> Make sure that your ATX 12V power supply can provide 8A on the +12V<br>
+lead and at least 1A on the +5-volt standby lead (+5VSB). The minimum<br>
+recommended wattage is 230 W, or 300W for a fully configured system.<br>
+The system can become unstable and might experience difficulty powering<br>
+up if the power supply is inadequate.
+> Use of a PSU with a higher power output is recommended when<br>
+configuring a system with more power-consuming devices. The system<br>
+may become unstable or may not boot up if the power is inadequate.<br>
+
+
+
 
 
 
