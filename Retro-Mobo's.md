@@ -83,7 +83,7 @@ Met deze opmerking ;
 
 ### Daarna
 
-komen de connectoren van de voeding of PSU;<br>
+komen de connectoren van de voeding of PSU;<br><br>
 **ATX power connectors (24-pin ATXPOWER, 4-pin ATX_CPU)**
 
 ![m2n68 6](http://test.aquapoeder.nl/retro18.jpg)
