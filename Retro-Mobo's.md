@@ -108,7 +108,7 @@ Met deze opmerkingen ;
 > You must install Windows® 2000 Service Pack 4 or the Windows® XP Service
 Pack1 before using Serial ATA hard disk drive.<br>
 
- * Volgens **The Retro web** zou het gaan om [Sata II](https://theretroweb.com/motherboards/s/asus-m2n68-la) poorten<br>
+ * Volgens **The Retro web** zou het gaan om [Sata II](https://theretroweb.com/motherboards/s/asus-m2n68-la) poorten ( P60 - P63 )<br> 
 
 
 
