@@ -69,7 +69,7 @@ de wat grotere aansluiting worden besproken ;<br><br>
 
 ![m2n68 5](http://test.aquapoeder.nl/retro16.jpg)<br>
 
-** IDE connector (40-1 pin PRIMARY_IDE) **
+**IDE connector (40-1 pin PRIMARY_IDE)**
 
 ![m2n68 6](http://test.aquapoeder.nl/retro17.jpg)
 
