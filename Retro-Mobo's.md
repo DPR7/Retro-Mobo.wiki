@@ -96,6 +96,24 @@ system will not boot up.<br>
 The system can become unstable and might experience difficulty powering up if the power supply is inadequate.<br>
 > Use of a PSU with a higher power output is recommended when configuring a system with more power-consuming devices. <br>
 
+***
+
+### Naast
+
+deze aansluiting zijn er ook 4 sata poorten aanwezig ;
+
+![m2n68 6](http://test.aquapoeder.nl/retro19.jpg)
+
+Met deze opmerkingen ;
+> You must install Windows® 2000 Service Pack 4 or the Windows® XP Service
+Pack1 before using Serial ATA hard disk drive.<br>
+
+Volgens **The Retro web** zou het gaan om Sata II (https://theretroweb.com/motherboards/s/asus-m2n68-la)<br>
+
+
+
+
+
 
 
 
