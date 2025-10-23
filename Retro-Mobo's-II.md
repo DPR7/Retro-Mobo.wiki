@@ -1,4 +1,4 @@
-## Review van de Asus P5KPL /##
+## Review van de Asus P5KPL <br>
 
 Via marktplaats was het makkelijk om aan dit moederboard te komen.<br>
 De reden van aankoop was een youtube filmpje van dat veel kijkers trekt.<br>
