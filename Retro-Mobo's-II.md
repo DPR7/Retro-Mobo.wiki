@@ -1,4 +1,4 @@
-## Review van de Asus P5KPL <br>
+## Review van de Asus P5KPL SE<br>
 
 Via marktplaats was het makkelijk om aan dit moederboard te komen.<br>
 De reden van aankoop was een youtube filmpje dat veel kijkers trekt.<br>
@@ -8,5 +8,5 @@ met producten die eigenlijk te weinig waardering krijgen. <br>
 <br>
 Maar goed, board gevonden, ontvangen en toen weer even aan de kant gelegd.. <br>
 Aangezien ik nog even geen goede bestemming er voor had ..<br>
-Wel bezig geweest met het opzoek van drivers en manuals.  [#1](https://theretroweb.com/motherboards/s/asus-p5kpl)<br>
+Wel bezig geweest met het opzoek van drivers en manuals.  [#1](https://theretroweb.com/motherboards/s/asus-p5kpl-se)<br>
 
