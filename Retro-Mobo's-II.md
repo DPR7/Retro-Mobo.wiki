@@ -8,5 +8,5 @@ met producten die eigenlijk te weinig waardering krijgen. <br>
 <br>
 Maar goed, board gevonden, ontvangen en toen weer even aan de kant gelegd.. <br>
 Aangezien ik nog even geen goede bestemming er voor had ..<br>
-Wel bezig geweest met het opzoek van drivers en manuals.  [text]#1(url)https://theretroweb.com/motherboards/s/asus-p5kpl(url)<br>
+Wel bezig geweest met het opzoek van drivers en manuals.  [text]#1(url=https://theretroweb.com/motherboards/s/asus-p5kpl)<br>
 
