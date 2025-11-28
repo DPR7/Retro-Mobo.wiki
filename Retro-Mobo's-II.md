@@ -1,4 +1,4 @@
-## Review van de Asus P5KPL SE<br>
+## Review van de Asus P5KPL AM SE<br>
 
 Via marktplaats was het makkelijk om aan dit moederboard te komen.<br>
 De reden van aankoop was een youtube filmpje dat veel kijkers trekt.<br>
@@ -13,7 +13,8 @@ Wel bezig geweest met het opzoeken van drivers en manuals.  [#1](https://theretr
 Zo kun op pagina 10 lezen dat gaat om een LGA 775 processer.
 <br>
 In de video wordt ook even over de gebruikte processoren gesproken. <br>
-Aan de bovenzijde gaat het om Intel's G31 die de 1333 mhz bus ondersteund.[#2](https://theretroweb.com/chips/249)<br><br>
+Aan de bovenzijde gaat het om Intel's G31 die de 1333 mhz bus ondersteund.[#2](https://theretroweb.com/chips/249)<br>
+De andere zijde betreft een 801 GH chip die als ICH7 door het leven gaat.<>
 
 
 
