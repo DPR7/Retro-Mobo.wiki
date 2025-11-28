@@ -8,5 +8,9 @@ met producten die eigenlijk te weinig waardering krijgen. <br>
 <br>
 Maar goed, board gevonden, ontvangen en toen weer even aan de kant gelegd.. <br>
 Aangezien ik nog even geen goede bestemming er voor had ..<br>
-Wel bezig geweest met het opzoek van drivers en manuals.  [#1](https://theretroweb.com/motherboards/s/asus-p5kpl-se)<br>
+Wel bezig geweest met het opzoeken van drivers en manuals.  [#1](https://theretroweb.com/motherboards/s/asus-p5kpl-se)<br>
+<br>
+Zo kun op pagina 10 lezen dat gaat om een LGA 775 processer.
+<br>
+
 
