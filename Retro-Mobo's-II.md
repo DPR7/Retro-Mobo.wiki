@@ -12,5 +12,8 @@ Wel bezig geweest met het opzoeken van drivers en manuals.  [#1](https://theretr
 <br>
 Zo kun op pagina 10 lezen dat gaat om een LGA 775 processer.
 <br>
+In de video wordt ook even over de gebruikte processoren gesproken. <br>
+Aan de bovenzijde gaat het om Intel's G31 die de 1333 mhz bus ondersteund.[#2](https://theretroweb.com/chips/249)<br><br>
+
 
 
