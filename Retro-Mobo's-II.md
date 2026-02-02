@@ -15,6 +15,10 @@ Zo kun je op pagina 10 lezen dat gaat om een LGA 775 processer.
 In de video wordt ook even over de gebruikte processoren gesproken. <br>
 Aan de bovenzijde gaat het om Intel's G31 die de 1333 mhz bus ondersteund.[#2](https://theretroweb.com/chips/249)<br>
 De andere zijde betreft een 801 GH chip die als ICH7 door het leven gaat.[#3](https://theretroweb.com/chips/289)<br>
+<br>
+Als eerste ging ik aan de slag met het oude Windows XP met SP 1<br>
+
+
 
 
 
