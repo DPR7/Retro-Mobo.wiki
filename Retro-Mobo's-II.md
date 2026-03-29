@@ -17,6 +17,8 @@ Aan de bovenzijde gaat het om Intel's G31 die de 1333 mhz bus ondersteund.[#2](h
 De andere zijde betreft een 801 GH chip die als ICH7 door het leven gaat.[#3](https://theretroweb.com/chips/289)<br>
 <br>
 Als eerste ging ik aan de slag met het oude Windows XP met SP 1<br>
+En probeerde de drivers die stonden op de Retroweb site. <br>
+De versies van Intel voor de chipsset gaven diverse fouten.<br>
 
 
 
