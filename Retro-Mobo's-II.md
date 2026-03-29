@@ -21,7 +21,10 @@ En probeerde de drivers die stonden op de Retroweb site. <br>
 De versies van Intel voor de chipsset gaven diverse fouten.<br>
 Andere driver die Asus aanbied werden niet herkend.<br>
 De audio kreeg ik wel aan de gang met de R2.74 Realtek driver.<br>
-<br>
+<br><br>
+Daarna door naar volgende XP versie met SP 2<br>
+En ging het goed met de Video en driver 6.14.10.4935 vanuit Asus. <br>
+
 
 
 
