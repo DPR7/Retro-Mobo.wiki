@@ -19,7 +19,7 @@ De andere zijde betreft een 801 GH chip die als ICH7 door het leven gaat.[#3](ht
 Als eerste ging ik aan de slag met het oude Windows XP met SP 1<br>
 En probeerde de drivers die stonden op de Retroweb site. <br>
 De versies van Intel voor de chip set gaven diverse fouten.<br>
-Andere driver die Asus aanbied werden niet herkend.<br>
+Andere drivers die Asus aanbied werden niet herkend.<br>
 De audio kreeg ik wel aan de gang met de R2.74 Realtek driver.<br>
 <br>
 Daarna door naar de volgende XP versie met SP 2<br>
