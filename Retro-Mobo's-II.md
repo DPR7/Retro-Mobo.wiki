@@ -1,4 +1,4 @@
-![alt](url)## Review van de Asus P5KPL AM SE<br>
+## Review van de Asus P5KPL AM SE<br>
 
 Via marktplaats was het makkelijk om aan dit moederboard te komen.<br>
 De reden van aankoop was een youtube filmpje dat veel kijkers trekt.<br>
