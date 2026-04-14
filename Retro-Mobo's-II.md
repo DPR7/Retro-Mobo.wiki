@@ -19,7 +19,7 @@ De andere zijde betreft een 801 GH chip die als ICH7 door het leven gaat.[#3](ht
 ### Even uitproberen <br>
 
 Als eerste ging ik aan de slag met het oude Windows XP met SP 1<br>
-En probeerde de drivers die stonden op de Retroweb site. <br>
+En probeerde de drivers die stonden op de Retroweb site.<br>
 ![mobo21](http://test.aquapoeder.nl/retromobo21.jpg)
 
 De versies van Intel voor de chip set waren niet echt nodig.<br>
