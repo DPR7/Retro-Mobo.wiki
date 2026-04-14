@@ -16,6 +16,9 @@ In de video wordt ook even over de gebruikte processoren gesproken. <br>
 Aan de bovenzijde gaat het om Intel's G31 die de 1333 mhz bus ondersteund.[#2](https://theretroweb.com/chips/249)<br>
 De andere zijde betreft een 801 GH chip die als ICH7 door het leven gaat.[#3](https://theretroweb.com/chips/289)<br>
 <br>
+
+### Even uitproberen <br>
+
 Als eerste ging ik aan de slag met het oude Windows XP met SP 1<br>
 En probeerde de drivers die stonden op de Retroweb site. <br>
 ![mobo21](http://test.aquapoeder.nl/retromobo21.jpg)
