@@ -1,4 +1,4 @@
-## Review van de Asus P5KPL AM SE<br>
+![alt](url)## Review van de Asus P5KPL AM SE<br>
 
 Via marktplaats was het makkelijk om aan dit moederboard te komen.<br>
 De reden van aankoop was een youtube filmpje dat veel kijkers trekt.<br>
@@ -18,7 +18,7 @@ De andere zijde betreft een 801 GH chip die als ICH7 door het leven gaat.[#3](ht
 <br>
 Als eerste ging ik aan de slag met het oude Windows XP met SP 1<br>
 En probeerde de drivers die stonden op de Retroweb site. <br>
-![alt]http://test.aquapoeder.nl/retro11.jpg(url)
+![alt](urlhttp://test.aquapoeder.nl/retro11.jpg)
 
 De versies van Intel voor de chip set gaven diverse fouten.<br>
 Andere drivers die Asus aanbied werden niet herkend.<br>
