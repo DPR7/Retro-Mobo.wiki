@@ -21,7 +21,10 @@ En probeerde de drivers die stonden op de Retroweb site. <br>
 ![mobo21](http://test.aquapoeder.nl/retromobo21.jpg)
 
 De versies van Intel voor de chip set waren niet echt nodig.<br>
-Andere drivers die Asus aanbied werden niet herkend.<br>
+Andere drivers die Asus aanbied werden niet herkend.
+<br>
+![mobo21](http://test.aquapoeder.nl/retromobo21.jpg)
+
 De audio kreeg ik wel aan de gang met de R2.74 Realtek driver.<br>
 <br>
 Daarna door naar de volgende XP versie met SP 2<br>
