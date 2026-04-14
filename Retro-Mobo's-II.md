@@ -27,6 +27,8 @@ Andere drivers die Asus aanbied werden niet herkend.<br>
 
 De audio kreeg ik wel aan de gang met de R2.74 Realtek driver.<br>
 <br>
+![mobo21](http://test.aquapoeder.nl/retromobo23.jpg)
+
 Daarna door naar de volgende XP versie met SP 2<br>
 En ging het goed met de Video en driver 6.14.10.4935 vanuit Asus. <br>
 Ook het LAN gebeuren ging goed met Realtek 5.724.423.2009 <br>
