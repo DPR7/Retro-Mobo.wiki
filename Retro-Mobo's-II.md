@@ -18,7 +18,7 @@ De andere zijde betreft een 801 GH chip die als ICH7 door het leven gaat.[#3](ht
 <br>
 Als eerste ging ik aan de slag met het oude Windows XP met SP 1<br>
 En probeerde de drivers die stonden op de Retroweb site. <br>
-![alt](urlhttp://test.aquapoeder.nl/retro11.jpg)
+![mobo21](http://test.aquapoeder.nl/retromobo21.jpg)
 
 De versies van Intel voor de chip set gaven diverse fouten.<br>
 Andere drivers die Asus aanbied werden niet herkend.<br>
