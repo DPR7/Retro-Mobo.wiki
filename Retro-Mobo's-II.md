@@ -21,7 +21,7 @@ En probeerde de drivers die stonden op de Retroweb site. <br>
 ![mobo21](http://test.aquapoeder.nl/retromobo21.jpg)
 
 De versies van Intel voor de chip set waren niet echt nodig.<br>
-Andere drivers die Asus aanbied werden niet herkend.
+Andere drivers die Asus aanbied werden niet herkend.<br>
 <br>
 ![mobo21](http://test.aquapoeder.nl/retromobo22.jpg)
 
