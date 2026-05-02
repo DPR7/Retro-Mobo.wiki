@@ -11,5 +11,11 @@ in een simulatie als je niet bekend bent me de software.<br>
 Na het opstarten keek ik als eerste of je met DEL in de bios kan komen.<br>
 Onder **MAIN** was het nodig om de tijd en datum opnieuw in te stellen.<br>
 Ook kun je daar zien of de drives worden gedetecteerd.<br>
+Verder keek ik of je onder **BOOT** kon kiezen voor de _Boot device priority.<br>
+In het BOOT menu ging ik even na **CDROM Drives** om de drive te checken.<br>
+Daar koos ik voor ik het _Boot device priority_ venster.<br>
+Als laatste gebruikte ik **F10** om settings te saven.
+
+
  
 
