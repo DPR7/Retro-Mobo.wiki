@@ -15,7 +15,7 @@ Verder keek ik of je onder **BOOT** kon kiezen voor de _Boot device priority_.<b
 In het **BOOT** menu ging ik even na **CDROM Drives** om de drive te checken.<br>
 Daar koos ik voor ik het _Boot device priority_ venster.<br>
 Vervolgens gebruikte ik **F10** om settings te saven.<br>
-Als laatste lade ik een cdrom met Windows ME in de cd-rom speler.<br>
+Als laatste lade ik een cdrom met Windows 98 in de cd-rom speler.<br>
 
 ## En daarna,
 
