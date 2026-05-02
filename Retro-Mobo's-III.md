@@ -15,7 +15,9 @@ Verder keek ik of je onder **BOOT** kon kiezen voor de _Boot device priority_.<b
 In het **BOOT** menu ging ik even na **CDROM Drives** om de drive te checken.<br>
 Daar koos ik voor ik het _Boot device priority_ venster.<br>
 Vervolgens gebruikte ik **F10** om settings te saven.<br>
-Als laatste lade ik een cdrom met Windows 98 in de cd-rom speler.<br>
+Als laatste lade ik een cdrom met Acronis 2017 in de cd-rom speler.<br>
 
 ## En daarna,
-
+Na de restart gebruikte ik Acronis true imaga om een partitie van 8 GB aan te maken.<br>
+Dit gaat via **Tools & Utilities** en **Add New Disk**<br>
+Pas wel even met eventuele data die nog aanwezig in en je niet kwijt wilt..<br>
