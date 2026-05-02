@@ -17,7 +17,7 @@ Daar koos ik voor ik het _Boot device priority_ venster.<br>
 Vervolgens gebruikte ik **F10** om settings te saven.<br>
 Als laatste lade ik een cdrom met Acronis 2017 in de cd-rom speler.<br>
 
-## En daarna,
+## En daarna
 Na de restart gebruikte ik Acronis true imaga om een partitie van 8 GB aan te maken.<br>
 Dit gaat via **Tools & Utilities** en **Add New Disk**<br>
 Pas wel even met eventuele data die nog aanwezig in en je niet kwijt wilt..<br>
