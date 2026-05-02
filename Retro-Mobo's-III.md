@@ -8,7 +8,7 @@ in een simulatie als je niet bekend bent me de software.<br>
 
 ### De startup
 
-Na het opstarten keek ik als eerste of je met DEL in de bios kan komen.<br>
+Na het opstarten keek ik als eerste of je met _DEL_ in de bios kan komen.<br>
 Onder **MAIN** was het nodig om de tijd en datum opnieuw in te stellen.<br>
 Ook kun je daar zien of de drives worden gedetecteerd.<br>
 Verder keek ik of je onder **BOOT** kon kiezen voor de _Boot device priority.<br>
