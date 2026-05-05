@@ -20,7 +20,7 @@ Als laatste lade ik een cdrom met Acronis 2017 in de cd-rom speler.<br>
 ## En daarna
 Na de restart gebruikte ik Acronis true image om een partitie van 8 GB aan te maken.<br>
 Dit gaat via **Tools & Utilities** en **Add New Disk** ( FAT 32 )<br>
-Pas wel even op met eventuele data die nog aanwezig in en je niet kwijt wilt..<br>
+Pas wel even op met eventuele data die nog aanwezig is en je niet kwijt wilt..<br>
 <br>
 Voor de restart plaatste ik een cd-rom met Windows 98 SE in de CD-rom drive.<br>
 In het eerste menu koos ik voor _Boot from CD-rom_<br>
