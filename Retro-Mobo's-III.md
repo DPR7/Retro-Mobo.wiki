@@ -31,7 +31,7 @@ Aan de bovenzijde kijk je welke letter de cd-speler heeft gekregen<br><br>
 ![alt](http://test.aquapoeder.nl/retromobo34a.jpg)<br><br>
 Nu ga je naar die drive en type je `cd win9x`<br><br>
 ![alt](http://test.aquapoeder.nl/retromobo35a.jpg)<br><br>
-Daar type je `scandisk c:`
-Vervolgens `setup -is`
+Daar type je `scandisk c:`<br>
+Vervolgens `setup -is`<br>
 
 
