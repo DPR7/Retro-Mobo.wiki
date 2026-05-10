@@ -24,9 +24,9 @@ Pas wel even op met eventuele data die nog aanwezig is en je niet kwijt wilt..<b
 <br>
 Voor de restart plaatste ik een cd-rom met Windows ME in de CD-rom drive.<br>
 In het eerste menu koos ik voor _Boot from CD-rom_<br>
-(http://test.aquapoeder.nl/retromobo32a.jpg)
+![alt](http://test.aquapoeder.nl/retromobo32a.jpg)
 Daarna ga je naar _Boot with CD-rom driver_<br>
-(http://test.aquapoeder.nl/retromobo33a.jpg)
+![alt](http://test.aquapoeder.nl/retromobo33a.jpg)
 Aan de bovenzijde kijk welke letter de cd-speler heeft gekregen<br>
 
 
