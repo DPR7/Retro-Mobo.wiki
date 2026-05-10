@@ -33,7 +33,9 @@ Nu ga je naar die drive en type je `cd win9x`<br><br>
 ![alt](http://test.aquapoeder.nl/retromobo35a.jpg)<br><br>
 Daar type je `scandisk c:`<br>
 Vervolgens `setup /is`<br>
-### Windows Installations
+### Windows Installation
+Als het goed is start de installatie van Windows ME nu verder.<br>
+
 
 
 
