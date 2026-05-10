@@ -23,10 +23,10 @@ Dit gaat via **Tools & Utilities** en **Add New Disk** ( FAT 32 )<br>
 Pas wel even op met eventuele data die nog aanwezig is en je niet kwijt wilt..<br>
 <br>
 Voor de restart plaatste ik een cd-rom met Windows ME in de CD-rom drive.<br>
-In het eerste menu koos ik voor _Boot from CD-rom_<br>
-![alt](http://test.aquapoeder.nl/retromobo32a.jpg)
+In het eerste menu koos ik voor _Boot from CD-rom_<br><br>
+![alt](http://test.aquapoeder.nl/retromobo32a.jpg)<br>
 Daarna ga je naar _Boot with CD-rom driver_<br>
-![alt](http://test.aquapoeder.nl/retromobo33a.jpg)
+![alt](http://test.aquapoeder.nl/retromobo33a.jpg)<br>
 Aan de bovenzijde kijk welke letter de cd-speler heeft gekregen<br>
 
 
