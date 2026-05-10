@@ -27,8 +27,10 @@ In het eerste menu koos ik voor _Boot from CD-rom_<br><br>
 ![alt](http://test.aquapoeder.nl/retromobo32a.jpg)<br>
 Daarna ga je naar _Boot with CD-rom driver_<br><br>
 ![alt](http://test.aquapoeder.nl/retromobo33a.jpg)<br><br>
-Aan de bovenzijde kijk welke letter de cd-speler heeft gekregen<br><br>
+Aan de bovenzijde kijk je welke letter de cd-speler heeft gekregen<br><br>
 ![alt](http://test.aquapoeder.nl/retromobo34a.jpg)<br><br>
+Nu ga je naar die drive en type je `cd win9x`<br><br
+
 
 
 
